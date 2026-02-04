@@ -1,0 +1,40 @@
+import type React from "react"
+import type { Metadata } from "next"
+import { Inter, Spectral } from "next/font/google"
+import { Analytics } from "@vercel/analytics/next"
+import "./globals.css"
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+})
+
+const spectral = Spectral({
+  subsets: ["latin"],
+  weight: ["400", "600", "700"],
+  variable: "--font-spectral",
+})
+
+export const metadata: Metadata = {
+  title: "OneDefiesAudio | Transforming Lives Through Powerful Conversations",
+  description:
+    "A podcast partnership dedicated to transformation in health, wealth, and relationships. Join our community of powerful listeners and become a stronger human being.",
+  icons: {
+    icon: "/oda-circle.png",
+  },
+}
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode
+}>) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <body className={`${inter.variable} ${spectral.variable} font-sans antialiased`} suppressHydrationWarning>
+        {children}
+        <Analytics />
+      </body>
+    </html>
+  )
+}
