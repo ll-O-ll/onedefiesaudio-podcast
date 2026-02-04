@@ -119,9 +119,18 @@ export default function PolicyPage() {
                                 <h2 className="text-2xl font-bold">Communication & Collaboration</h2>
                             </div>
                             <div className="text-gray-300 leading-relaxed space-y-3">
-                                <p>Effective communication is essential for remote success:</p>
+                                <p>Effective communication is essential for remote success. OneDefiesAudio uses the following platforms:</p>
+                                <div className="bg-purple-500/10 border border-purple-500/20 rounded-lg p-4 my-4">
+                                    <h3 className="font-semibold text-purple-300 mb-2">Official Communication Tools:</h3>
+                                    <ul className="list-disc list-inside space-y-2 ml-4">
+                                        <li><span className="font-semibold">Email</span> - Primary communication for formal correspondence and guest coordination</li>
+                                        <li><span className="font-semibold">Instagram DM</span> - Social media engagement and guest outreach</li>
+                                        <li><span className="font-semibold">WhatsApp</span> - Quick team communication and client messaging</li>
+                                    </ul>
+                                </div>
+                                <p>Team members are expected to:</p>
                                 <ul className="list-disc list-inside space-y-2 ml-4">
-                                    <li>Use designated platforms for team communication (Slack, email, etc.)</li>
+                                    <li>Monitor all designated communication channels regularly</li>
                                     <li>Provide regular updates on project progress and deliverables</li>
                                     <li>Practice empathy and patience in all virtual interactions</li>
                                     <li>Maintain professionalism in all digital communications</li>
@@ -134,12 +143,19 @@ export default function PolicyPage() {
                         <motion.div {...fadeInUp}>
                             <h2 className="text-2xl font-bold mb-4">Equipment & Technology</h2>
                             <div className="text-gray-300 leading-relaxed space-y-3">
+                                <div className="bg-green-500/10 border border-green-500/20 rounded-lg p-4 mb-4">
+                                    <h3 className="font-semibold text-green-300 mb-2">Podcast Production Platform:</h3>
+                                    <ul className="list-disc list-inside space-y-2 ml-4">
+                                        <li><span className="font-semibold">Riverside</span> - Used for hosting and recording all podcast episodes</li>
+                                    </ul>
+                                </div>
                                 <p>Remote workers are responsible for:</p>
                                 <ul className="list-disc list-inside space-y-2 ml-4">
-                                    <li>Maintaining a reliable internet connection (minimum speeds to be specified)</li>
-                                    <li>Providing their own workspace that is conducive to productivity</li>
-                                    <li>Ensuring proper equipment for audio/video calls and content creation</li>
-                                    <li>Protecting company information and maintaining data security</li>
+                                    <li>Maintaining a reliable high-speed internet connection (minimum 10 Mbps upload for podcast recording)</li>
+                                    <li>Providing their own workspace that is conducive to productivity and recording</li>
+                                    <li>Ensuring proper equipment for audio/video calls and content creation (quality microphone, headphones, webcam)</li>
+                                    <li>Having access to required platforms: Email, Instagram, WhatsApp, and Riverside</li>
+                                    <li>Protecting company information and maintaining data security across all platforms</li>
                                 </ul>
                             </div>
                         </motion.div>
