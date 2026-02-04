@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { motion } from "framer-motion"
-import { ArrowRight, Youtube, Instagram, Heart, Target, Sparkles } from "lucide-react"
+import { ArrowRight, Youtube, Instagram, Heart, Target, Sparkles, Music2 } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 
@@ -98,6 +98,22 @@ export default function OneDefiesAudioPage() {
                 >
                   <Youtube className="h-5 w-5" />
                   Watch on YouTube
+                </a>
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="border-2 border-green-400 bg-transparent text-green-300 hover:bg-green-500/20 font-semibold px-8"
+              >
+                <a
+                  href="https://open.spotify.com/show/7zTdh3k9PBAdUVUNoJhNY7?si=nq0h8iyHTtKBGz6UyUAxPA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2"
+                >
+                  <Music2 className="h-5 w-5" />
+                  Listen on Spotify
                 </a>
               </Button>
               <Button
@@ -234,6 +250,16 @@ export default function OneDefiesAudioPage() {
               >
                 <a href="https://youtube.com/@onedefiesaudio" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
                   <Youtube className="h-5 w-5" />
+                </a>
+              </Button>
+              <Button
+                variant="ghost"
+                size="icon"
+                asChild
+                className="text-gray-400 hover:text-green-400 hover:bg-green-500/10"
+              >
+                <a href="https://open.spotify.com/show/7zTdh3k9PBAdUVUNoJhNY7?si=nq0h8iyHTtKBGz6UyUAxPA" target="_blank" rel="noopener noreferrer" aria-label="Spotify">
+                  <Music2 className="h-5 w-5" />
                 </a>
               </Button>
               <Button
