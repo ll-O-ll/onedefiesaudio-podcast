@@ -6,6 +6,7 @@ import { motion } from "framer-motion"
 import { ArrowRight, Youtube, Instagram, Heart, Target, Sparkles, Music2 } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
+import GuestForm from "@/components/guest-form"
 
 const fadeInUp = {
   initial: { opacity: 0, y: 20 },
@@ -52,6 +53,12 @@ export default function OneDefiesAudioPage() {
                 className="hidden text-sm text-gray-300 transition-colors hover:text-white sm:inline-block"
               >
                 Values
+              </Link>
+              <Link
+                href="#guest-form"
+                className="hidden text-sm text-purple-300 transition-colors hover:text-purple-100 sm:inline-block font-semibold"
+              >
+                Be a Guest
               </Link>
               <Link
                 href="/policy"
@@ -232,6 +239,9 @@ export default function OneDefiesAudioPage() {
           </motion.div>
         </div>
       </section>
+
+      {/* Guest Scheduling */}
+      <GuestForm />
 
       {/* Footer */}
       <footer className="border-t border-white/10 px-4 py-12 sm:px-6 lg:px-8 bg-slate-900/80 backdrop-blur-sm">
